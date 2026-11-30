@@ -160,44 +160,45 @@ Android 源码、进阶、音视频。
 | #&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 书名 <img src="assets/spacer.png" width="399" height="1" alt=""> | 大小&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 下载&nbsp; |
 |---:|---|---:|---|
 | 1 | 21个项目玩转深度学习：基于TensorFlow的实践详解 | 12.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9db15cae71f0215381da049dc8f674f0.pdf) |
-| 2 | AutoML Methods, Systems, Challenges | 6.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/837c2fb5b041c48e3ce78f1ce0321963.pdf) |
-| 3 | From None to Machine Learning | 20.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c453f170c80a77981ec79fc49f8a41a5.pdf) |
-| 4 | Machine Learning in Action | 10.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/19dbfb38b21e755d9f6340988f3ecd24.pdf) |
-| 5 | Machine Learning in Action（英文原版） | 6.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/a6ec01770c8d19ca3dc815930474400e.pdf) |
-| 6 | Machine Learning | 37.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b79ff895e0f7668ed1c931631a4acc9b.pdf) |
-| 7 | Pattern recognition and machine learning | 8.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/ee849d68d23daa6ef1631d25d95ad402.pdf) |
-| 8 | Pattern recognition and machine learning_马春<br />鹏翻译版 | 13.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/8904786fe729c3c2d1c3019e0c5916e6.pdf) |
-| 9 | Programming Collective Intelligence | 3.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e2f0fa596a3576fe58e27db270a5d5ea.pdf) |
-| 10 | PyTorch 1.0 Bringing research and production<br />together Presentation | 7.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/50f8cd77747c379b5e5f0d38c212b062.pdf) |
-| 11 | scikit-learn机器学习：常用算法原理及编程实战 | 21.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79e67f557fe4555b7926141d31c85630.pdf) |
-| 12 | Spark机器学习 | 9.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/169f4011cadd2606543fe24e9be70d6c.pdf) |
-| 13 | Spark高级数据分析 | 18.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c2ee7b797c560bebfe7d34731ddd1d08.pdf) |
-| 14 | StatQuest图解机器学习 | 92.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/15925b5299c726726045baede5d1500d.pdf) |
-| 15 | StatQuest图解神经网络与深度学习 | 287.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/84c08240fad3f34ed45568fafb8f14fc.pdf) |
-| 16 | TensorFlow 官方文档中文版 | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0ee13862237f1e758755dffdc209a3c9.pdf) |
-| 17 | 人工智能基础课-王天一 | 13.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/1c9a359fc5c79f3211609588089a13d3.pdf) |
-| 18 | 人工智能通识基础 | 115.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0e6a81ea5f7d02513180eac06b1bd700.pdf) |
-| 19 | 实战Google深度学习框架 | 96.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b729f771d05ce848e4312a8541b95abc.pdf) |
-| 20 | 支持向量机通俗导论（理解SVM的三层境界）Latex版 | 1.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/bc44d1ae31abf3dc85232cd5597f9dd3.pdf) |
-| 21 | 机器学习-周志华 | 39.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e9c100526385796e91cc7d774752b66e.pdf) |
-| 22 | 机器学习-汤姆・米切尔 | 3.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79d18dcd84f8842d2a868598c5fa326b.pdf) |
-| 23 | 机器学习之实用案例解析 | 35.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/5609cdba58ea03fab720c2a1752cd6ca.pdf) |
-| 24 | 机器学习及其应用 | 32.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/03d7284396bfad593b62dbdad846c738.pdf) |
-| 25 | 机器学习导论 | 97.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9c94bfc11673a90be1fa3ae3200b1b94.pdf) |
-| 26 | 机器学习算法原理与编程实践 | 3.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2a467b909f36a4656df93821acb4d99f.pdf) |
-| 27 | 机器学习训练秘籍-中文-吴恩达 | 5.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/6f4d1836d8c41233e315f981881deb4e.pdf) |
-| 28 | 机器学习训练秘籍-英文-吴恩达 | 4.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9e8f77e479d4500e7b1f65b2be9fce44.pdf) |
-| 29 | 深度学习 | 38.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fdf47eaad7b836d57a4fa01c6f0c9883.pdf) |
-| 30 | 深度学习入门之PyTorch.廖星宇(详细书签) | 60.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/10ba3ebb3f4aa23b70fe0ea406e3c924.pdf) |
-| 31 | 深度学习基础教程-斯坦福大学 | 9.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2e1cf57152de2ab81cfd0687c2749b23.pdf) |
-| 32 | 深度学习（英文版） | 23.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fe615a68c3b8c5e2d2f32035e996c5bf.pdf) |
-| 33 | 理解深度学习-Simon J.D.Prince | 143.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/dccd56454a5f3c0d47f3605a046ee12d.pdf) |
-| 34 | 神经网络和深度学习 | 3.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/65577f53b75b3a1df2deebceb324abd6.pdf) |
-| 35 | 统计学习导论基于R应用中文版 | 18.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/123d494264e2058e641c36d96af3a626.pdf) |
-| 36 | 统计学习方法 | 17.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e558de0f154f2d01e401fe07be90de41.pdf) |
-| 37 | 解析卷积神经网络—深度学习实践手册 | 49.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/376021eed8647512e3e1e0b1a58fdff3.pdf) |
-| 38 | 迁移学习简明手册 | 3.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b3f8921b1a6a9743f55e45b6772e4563.pdf) |
-| 39 | 面向机器智能的TensorFlow实践 | 24.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/f108f5bdfb89b1d47a7cbb484d932ebe.pdf) |
+| 2 | Agentic Design Patterns 中文版 | 15.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/ac052d99420f24fefb04fb40cf07588a.pdf) |
+| 3 | AutoML Methods, Systems, Challenges | 6.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/837c2fb5b041c48e3ce78f1ce0321963.pdf) |
+| 4 | From None to Machine Learning | 20.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c453f170c80a77981ec79fc49f8a41a5.pdf) |
+| 5 | Machine Learning in Action | 10.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/19dbfb38b21e755d9f6340988f3ecd24.pdf) |
+| 6 | Machine Learning in Action（英文原版） | 6.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/a6ec01770c8d19ca3dc815930474400e.pdf) |
+| 7 | Machine Learning | 37.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b79ff895e0f7668ed1c931631a4acc9b.pdf) |
+| 8 | Pattern recognition and machine learning | 8.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/ee849d68d23daa6ef1631d25d95ad402.pdf) |
+| 9 | Pattern recognition and machine learning_马春<br />鹏翻译版 | 13.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/8904786fe729c3c2d1c3019e0c5916e6.pdf) |
+| 10 | Programming Collective Intelligence | 3.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e2f0fa596a3576fe58e27db270a5d5ea.pdf) |
+| 11 | PyTorch 1.0 Bringing research and production<br />together Presentation | 7.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/50f8cd77747c379b5e5f0d38c212b062.pdf) |
+| 12 | scikit-learn机器学习：常用算法原理及编程实战 | 21.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79e67f557fe4555b7926141d31c85630.pdf) |
+| 13 | Spark机器学习 | 9.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/169f4011cadd2606543fe24e9be70d6c.pdf) |
+| 14 | Spark高级数据分析 | 18.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c2ee7b797c560bebfe7d34731ddd1d08.pdf) |
+| 15 | StatQuest图解机器学习 | 92.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/15925b5299c726726045baede5d1500d.pdf) |
+| 16 | StatQuest图解神经网络与深度学习 | 287.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/84c08240fad3f34ed45568fafb8f14fc.pdf) |
+| 17 | TensorFlow 官方文档中文版 | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0ee13862237f1e758755dffdc209a3c9.pdf) |
+| 18 | 人工智能基础课-王天一 | 13.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/1c9a359fc5c79f3211609588089a13d3.pdf) |
+| 19 | 人工智能通识基础 | 115.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0e6a81ea5f7d02513180eac06b1bd700.pdf) |
+| 20 | 实战Google深度学习框架 | 96.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b729f771d05ce848e4312a8541b95abc.pdf) |
+| 21 | 支持向量机通俗导论（理解SVM的三层境界）Latex版 | 1.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/bc44d1ae31abf3dc85232cd5597f9dd3.pdf) |
+| 22 | 机器学习-周志华 | 39.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e9c100526385796e91cc7d774752b66e.pdf) |
+| 23 | 机器学习-汤姆・米切尔 | 3.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79d18dcd84f8842d2a868598c5fa326b.pdf) |
+| 24 | 机器学习之实用案例解析 | 35.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/5609cdba58ea03fab720c2a1752cd6ca.pdf) |
+| 25 | 机器学习及其应用 | 32.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/03d7284396bfad593b62dbdad846c738.pdf) |
+| 26 | 机器学习导论 | 97.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9c94bfc11673a90be1fa3ae3200b1b94.pdf) |
+| 27 | 机器学习算法原理与编程实践 | 3.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2a467b909f36a4656df93821acb4d99f.pdf) |
+| 28 | 机器学习训练秘籍-中文-吴恩达 | 5.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/6f4d1836d8c41233e315f981881deb4e.pdf) |
+| 29 | 机器学习训练秘籍-英文-吴恩达 | 4.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9e8f77e479d4500e7b1f65b2be9fce44.pdf) |
+| 30 | 深度学习 | 38.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fdf47eaad7b836d57a4fa01c6f0c9883.pdf) |
+| 31 | 深度学习入门之PyTorch.廖星宇(详细书签) | 60.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/10ba3ebb3f4aa23b70fe0ea406e3c924.pdf) |
+| 32 | 深度学习基础教程-斯坦福大学 | 9.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2e1cf57152de2ab81cfd0687c2749b23.pdf) |
+| 33 | 深度学习（英文版） | 23.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fe615a68c3b8c5e2d2f32035e996c5bf.pdf) |
+| 34 | 理解深度学习-Simon J.D.Prince | 143.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/dccd56454a5f3c0d47f3605a046ee12d.pdf) |
+| 35 | 神经网络和深度学习 | 3.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/65577f53b75b3a1df2deebceb324abd6.pdf) |
+| 36 | 统计学习导论基于R应用中文版 | 18.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/123d494264e2058e641c36d96af3a626.pdf) |
+| 37 | 统计学习方法 | 17.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e558de0f154f2d01e401fe07be90de41.pdf) |
+| 38 | 解析卷积神经网络—深度学习实践手册 | 49.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/376021eed8647512e3e1e0b1a58fdff3.pdf) |
+| 39 | 迁移学习简明手册 | 3.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b3f8921b1a6a9743f55e45b6772e4563.pdf) |
+| 40 | 面向机器智能的TensorFlow实践 | 24.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/f108f5bdfb89b1d47a7cbb484d932ebe.pdf) |
 
 </details>
 
