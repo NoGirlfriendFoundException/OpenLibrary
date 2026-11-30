@@ -113,7 +113,7 @@ Android 源码、进阶、音视频。
 | 5 | Android云存储客户端开发_杜纪魁 | 122.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/1652ad0ac1af079e8c67b58574d2fa60.pdf) |
 | 6 | Android全埋点解决方案 | 27.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/bdd67a9aa081d681b0988d2dc4960db1.pdf) |
 | 7 | Android安全攻防权威指南 | 89.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/74b927bc118900e180778ae43dbe91c1.pdf) |
-| 8 | Android应用性能优化【共享完成】 | 18.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/d9610715a09abb4fb39e1f0111f70dda.pdf) |
+| 8 | Android应用性能优化-白龙 | 18.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/d9610715a09abb4fb39e1f0111f70dda.pdf) |
 | 9 | Android应用稳定性剖析与优化-pika | 8.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/fd0b1c99aa002c1ae23e71c3653784d1.pdf) |
 | 10 | Android开发艺术探索 | 145.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/4e8b986903b788a19138f55734229e7b.pdf) |
 | 11 | Android性能优化—实战解析 | 134.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/4578a258a9a0acbcf96be1b8adf4c99c.pdf) |
